@@ -1,4 +1,4 @@
-Welcome to the RadioShackCorp-Clock-Kit-Source-Code-2770346- wiki!
+Welcome to the RadioShackCorp-Clock-Kit-Source-Code-2770346-(my revision) wiki!
 
 This first revision iteration deals only with firmware changes. The hardware is not modified.
 These changes include:
